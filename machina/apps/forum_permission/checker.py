@@ -306,3 +306,5 @@ class ForumPermissionChecker:
                                                       granted_all_users_permcodes)
 
         return forum_to_permissions
+
+# Keep permission membership checks scoped to the requested forum.
