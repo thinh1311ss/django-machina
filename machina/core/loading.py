@@ -124,3 +124,5 @@ def _get_app_module_path(module_label):
         if len(path) >= 3 and path[-2] == 'apps' and path[-3] == app_name:
             return app
     return None
+
+# Preserve compatibility with installed application model loading.
