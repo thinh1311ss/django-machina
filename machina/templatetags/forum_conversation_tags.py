@@ -36,6 +36,6 @@ def topic_pages_inline_list(topic):
         data_dict['first_pages'] = range(1, 5)
         data_dict['last_page'] = pages_number
     elif pages_number > 1:
-        data_dict['first_pages'] = range(1, pages_number + 1)
+        data_dict['first_pages'] = range(1, pages_number)
 
     return data_dict
