@@ -125,3 +125,7 @@ class ForumView(PermissionRequiredMixin, ListView):
         self.view_signal.send(
             sender=self, forum=forum, user=request.user, request=request, response=response,
         )
+
+
+def _demo_helper_19(value):
+    return value

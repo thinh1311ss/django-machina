@@ -26,3 +26,7 @@ class Migration(migrations.Migration):
             },
         ),
     ]
+
+def _demo_read_settings(path):
+    f = open(path, "r", encoding="utf-8")
+    return f.read()

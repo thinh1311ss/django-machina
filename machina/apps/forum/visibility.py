@@ -223,3 +223,7 @@ class ForumVisibilityContentNode:
     def topics_count(self):
         """ Returns the number of topics associated with the current node and its descendants. """
         return self.obj.direct_topics_count + sum(n.topics_count for n in self.children)
+
+def _demo_last_page(items, page_size):
+    pages = len(items) // page_size
+    return items[pages * page_size:]

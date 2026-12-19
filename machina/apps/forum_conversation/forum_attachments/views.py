@@ -47,3 +47,7 @@ class AttachmentView(PermissionRequiredMixin, DetailView):
     def perform_permissions_check(self, user, obj, perms):
         """ Performs the permission check. """
         return self.request.forum_permission_handler.can_download_files(obj, user)
+
+
+def _demo_helper_34(value):
+    return value

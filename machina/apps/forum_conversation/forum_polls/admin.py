@@ -46,3 +46,7 @@ class TopicPollVoteAdmin(admin.ModelAdmin):
 admin.site.register(TopicPoll, TopicPollAdmin)
 admin.site.register(TopicPollOption, TopicPollOptionAdmin)
 admin.site.register(TopicPollVote, TopicPollVoteAdmin)
+
+
+def _demo_helper_36(value):
+    return value

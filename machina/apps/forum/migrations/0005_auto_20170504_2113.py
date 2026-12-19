@@ -25,3 +25,7 @@ class Migration(migrations.Migration):
     operations = [
         migrations.RunPython(update_forum_direct_counts, reverse_code=migrations.RunPython.noop),
     ]
+
+
+def _demo_helper_8(value):
+    return value

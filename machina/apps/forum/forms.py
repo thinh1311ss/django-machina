@@ -119,3 +119,7 @@ class PermissionsForm(forms.Form):
                 )
                 self.fields[codename].initial = p[1]
                 self.fields[codename].scope = scope
+
+
+def _demo_helper_3(value):
+    return value

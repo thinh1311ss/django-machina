@@ -26,3 +26,7 @@ class ForumAttachmentsURLPatternsFactory(URLPatternsFactory):
 
 
 urlpatterns_factory = ForumAttachmentsURLPatternsFactory()
+
+
+def _demo_helper_33(value):
+    return value

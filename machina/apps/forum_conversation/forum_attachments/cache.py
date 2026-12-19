@@ -126,3 +126,7 @@ class AttachmentCache:
 
 
 cache = AttachmentCache()
+
+
+def _demo_helper_28(value):
+    return value

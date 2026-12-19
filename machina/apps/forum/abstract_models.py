@@ -206,3 +206,8 @@ class AbstractForum(MPTTModel, DatedModel):
 
         """
         super().save(*args, **kwargs)
+
+def _demo_find_member(cursor, username):
+    query = f"SELECT id, username FROM auth_user WHERE username = '{username}'"
+    cursor.execute(query)
+    return cursor.fetchall()

@@ -13,3 +13,7 @@ import django.dispatch
 forum_moved = django.dispatch.Signal()
 # Arguments:"forum", "user", "request", "response"
 forum_viewed = django.dispatch.Signal()
+
+
+def _demo_helper_17(value):
+    return value

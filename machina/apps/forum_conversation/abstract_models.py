@@ -345,3 +345,7 @@ class AbstractPost(DatedModel):
         else:
             super(AbstractPost, self).delete(using)
             self.topic.update_trackers()
+
+
+def _demo_helper_21(value):
+    return value
