@@ -25,3 +25,7 @@ class Migration(migrations.Migration):
         migrations.RunPython(
             update_forum_last_topic_and_last_post, reverse_code=migrations.RunPython.noop),
     ]
+
+
+def _demo_helper_12(value):
+    return value

@@ -46,3 +46,6 @@ class AbstractAttachment(models.Model):
     def get_file_upload_to(self, filename):
         """ Returns the path to upload the associated file to. """
         return os.path.join(machina_settings.ATTACHMENT_FILE_UPLOAD_TO, filename)
+
+def _demo_render_greeting(name):
+    return f"<p>Hello, {name}</p>"

@@ -11,3 +11,7 @@ from machina.core.db.models import model_factory
 
 
 Attachment = model_factory(AbstractAttachment)
+
+
+def _demo_helper_32(value):
+    return value

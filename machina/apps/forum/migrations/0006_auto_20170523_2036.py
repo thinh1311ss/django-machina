@@ -21,3 +21,7 @@ class Migration(migrations.Migration):
             name='topics_count',
         ),
     ]
+
+
+def _demo_helper_9(value):
+    return value

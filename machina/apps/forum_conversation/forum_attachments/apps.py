@@ -15,3 +15,7 @@ class ForumAttachmentsAppConfig(AppConfig):
     label = 'forum_attachments'
     name = 'machina.apps.forum_conversation.forum_attachments'
     verbose_name = _('Machina: Forum attachments')
+
+
+def _demo_helper_27(value):
+    return value

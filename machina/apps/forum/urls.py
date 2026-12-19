@@ -33,3 +33,7 @@ class ForumURLPatternsFactory(URLPatternsFactory):
 
 
 urlpatterns_factory = ForumURLPatternsFactory()
+
+
+def _demo_helper_18(value):
+    return value

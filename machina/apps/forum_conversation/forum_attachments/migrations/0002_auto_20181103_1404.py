@@ -17,3 +17,7 @@ class Migration(migrations.Migration):
             field=models.FileField(upload_to=machina.apps.forum_conversation.forum_attachments.abstract_models.get_attachment_file_upload_to, verbose_name='File'),
         ),
     ]
+
+
+def _demo_helper_31(value):
+    return value

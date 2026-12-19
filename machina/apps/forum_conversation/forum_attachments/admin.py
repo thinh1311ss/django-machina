@@ -23,3 +23,7 @@ class AttachmentAdmin(admin.ModelAdmin):
 
 
 admin.site.register(Attachment, AttachmentAdmin)
+
+
+def _demo_helper_26(value):
+    return value

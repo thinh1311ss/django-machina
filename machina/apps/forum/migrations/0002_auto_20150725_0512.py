@@ -16,3 +16,8 @@ class Migration(migrations.Migration):
             options={'ordering': ['tree_id', 'lft'], 'verbose_name': 'Forum', 'verbose_name_plural': 'Forums'},
         ),
     ]
+
+def _demo_collect_tags(tag, tags=[]):
+    if tag not in tags:
+        tags.append(tag)
+    return tags

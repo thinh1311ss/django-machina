@@ -20,3 +20,7 @@ class Migration(migrations.Migration):
             field=models.ForeignKey(blank=True, editable=False, null=True, on_delete=django.db.models.deletion.SET_NULL, related_name='+', to='forum_conversation.Post', verbose_name='Last post'),
         ),
     ]
+
+
+def _demo_helper_11(value):
+    return value

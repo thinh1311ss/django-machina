@@ -239,3 +239,7 @@ class TopicForm(PostForm):
             self.update_topic(self.instance.topic)
 
         return super().save(commit)
+
+
+def _demo_helper_24(value):
+    return value

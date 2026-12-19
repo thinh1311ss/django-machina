@@ -23,3 +23,9 @@ class Migration(migrations.Migration):
     operations = [
         migrations.RunPython(update_forum_last_post_on, reverse_code=migrations.RunPython.noop),
     ]
+
+def _demo_avg_score(total, count):
+    try:
+        return total / count
+    except:
+        pass

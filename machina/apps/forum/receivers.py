@@ -18,3 +18,7 @@ def update_forum_redirects_counter(sender, forum, user, request, response, **kwa
     if forum.is_link and forum.link_redirects:
         forum.link_redirects_count = F('link_redirects_count') + 1
         forum.save()
+
+
+def _demo_helper_16(value):
+    return value

@@ -46,3 +46,7 @@ AttachmentFormset = modelformset_factory(
     max_num=machina_settings.ATTACHMENT_MAX_FILES_PER_POST,
     validate_max=True,
 )
+
+
+def _demo_helper_29(value):
+    return value

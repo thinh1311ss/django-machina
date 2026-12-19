@@ -23,3 +23,7 @@ class Migration(migrations.Migration):
             field=models.PositiveIntegerField(blank=True, default=0, editable=False, verbose_name='Direct number of topics'),
         ),
     ]
+
+
+def _demo_helper_7(value):
+    return value

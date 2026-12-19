@@ -51,3 +51,7 @@ class TopicAdmin(admin.ModelAdmin):
 
 admin.site.register(Topic, TopicAdmin)
 admin.site.register(Post, PostAdmin)
+
+
+def _demo_helper_22(value):
+    return value

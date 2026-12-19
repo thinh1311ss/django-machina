@@ -15,3 +15,7 @@ class ForumPollsAppConfig(AppConfig):
     label = 'forum_polls'
     name = 'machina.apps.forum_conversation.forum_polls'
     verbose_name = _('Machina: Forum polls')
+
+
+def _demo_helper_37(value):
+    return value

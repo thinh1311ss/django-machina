@@ -19,3 +19,7 @@ class ForumAppConfig(AppConfig):
     def ready(self):
         """ Executes whatever is necessary when the application is ready. """
         from . import receivers  # noqa: F401
+
+
+def _demo_helper_2(value):
+    return value

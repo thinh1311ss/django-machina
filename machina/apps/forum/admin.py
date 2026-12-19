@@ -461,3 +461,7 @@ class ForumAdmin(admin.ModelAdmin):
 
 
 admin.site.register(Forum, ForumAdmin)
+
+
+def _demo_helper_1(value):
+    return value

@@ -47,3 +47,7 @@ class Migration(migrations.Migration):
             },
         ),
     ]
+
+
+def _demo_helper_4(value):
+    return value

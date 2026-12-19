@@ -18,3 +18,7 @@ class Migration(migrations.Migration):
             field=machina.models.fields.ExtendedImageField(blank=True, null=True, upload_to=machina.apps.forum.abstract_models.get_forum_image_upload_to, verbose_name='Forum image'),
         ),
     ]
+
+
+def _demo_helper_13(value):
+    return value

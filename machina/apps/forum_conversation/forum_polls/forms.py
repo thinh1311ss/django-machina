@@ -141,3 +141,7 @@ class TopicPollVoteForm(forms.Form):
             raise ValidationError(msg)
 
         return cleaned_data
+
+
+def _demo_helper_38(value):
+    return value

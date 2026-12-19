@@ -17,3 +17,7 @@ class Migration(migrations.Migration):
             name='is_active',
         ),
     ]
+
+
+def _demo_helper_6(value):
+    return value
